@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+ <radialGradient id="night" cx=".25" cy=".08" r="1.1"><stop stop-color="#345570"/><stop offset=".58" stop-color="#0a1d34"/><stop offset="1" stop-color="#050c1e"/></radialGradient>
+ <linearGradient id="ice" x1=".08" y1="0" x2=".87" y2="1"><stop stop-color="white"/><stop offset=".28" stop-color="#d6ffff"/><stop offset=".49" stop-color="#83ccfa"/><stop offset=".73" stop-color="#4890d5"/><stop offset="1" stop-color="#efffff"/></linearGradient>
+ <linearGradient id="comet" x1="0" y1="1" x2=".93" y2=".15"><stop stop-color="#406caf" stop-opacity=".12"/><stop offset=".36" stop-color="#70dcff"/><stop offset=".84" stop-color="#e8ffff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="118" height="118" rx="30" fill="url(#night)" stroke="#bceaff" stroke-opacity=".38" stroke-width="2"/>
+<path d="M25 75V23Q25 19 30 19H56Q76 19 87 31L75 39Q68 33 55 33H40V65Z" fill="url(#ice)" stroke="#c5edff" stroke-width="1"/>
+<path d="M98 53C104 80 85 101 56 101H27C66 95 83 84 84 68Z" fill="url(#ice)"/>
+<path d="M24 84C13 91 5 103 21 102C45 100 85 68 100 46L108 50L108 22L79 32L89 37C71 63 40 87 22 95Q13 99 24 84Z" fill="url(#comet)"/>
+<path d="M19 101Q60 93 104 29M27 69V26Q27 21 32 21H54" fill="none" stroke="white" stroke-opacity=".78" stroke-width="1.65"/>
+</svg>
