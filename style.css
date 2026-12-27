@@ -600,3 +600,12 @@ dialog .choose label{overflow-wrap:anywhere}
 dialog .choose summary{padding:9px 0}
 .chips button{min-width:0}
 @media(max-width:360px){.periods button,.chips button{font-size:12px}.widget{padding:12px}.widget strong{font-size:22px}.widget .caption{font-size:13px}}
+header b i{border-radius:30%;box-shadow:0 0 16px #6eead832}
+header b{letter-spacing:1.8px;font-weight:820}
+header b .partner{font-weight:500}
+.widget .caption span{font-weight:700}
+.totals div{overflow-wrap:anywhere}
+.totals strong{font-size:clamp(23px,7vw,32px)}
+main .totals:not(:has(div:nth-child(3))){grid-template-columns:repeat(auto-fit,minmax(40%,1fr))}
+section:has(.empty){padding:15px}
+@media(max-height:740px){main:has(.week) .title{margin-top:48px}main{padding-top:calc(12px + env(safe-area-inset-top))}}
